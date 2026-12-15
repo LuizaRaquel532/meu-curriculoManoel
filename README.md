@@ -1,1 +1,1 @@
-# meu-curriculoManoel
+# curriculo-Manoel
